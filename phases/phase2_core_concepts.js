@@ -9,6 +9,7 @@ function runPhase2CoreConcepts() {
 	const greetExpression = function (name) {
 		return `Hi, ${name}`;
 	};
+	
 
 	const greetArrow = (name = "Anonymous") => `Hey, ${name}`;
 	console.log(greet("Ava"), greetExpression("Ben"), greetArrow());
